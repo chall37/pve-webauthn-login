@@ -1,6 +1,6 @@
 {
-  "proxmox/pve-access-control": "df0a60e74d8040f3a8f066c840a76c4b5b8aff9e",
-  "proxmox/pve-manager": "3936276e2241b07a9546747e2ff2a91b4502c429",
-  "proxmox/pve-http-server": "5c9e4ea773364bdb7ae0e2faec5750fe58129a47",
-  "proxmox/proxmox-widget-toolkit": "4e8d9031d5f036033e822d1a3d654429b4b54a4b"
+  "proxmox/pve-access-control": "7dfa5c97235c7e4f0a2acc777dbe1201962dd60a",
+  "proxmox/pve-manager": "ca3bcb0f76d464d365294baa4e571388a6f21912",
+  "proxmox/pve-http-server": "c6685e4b195ea4ea8ebefee0cd9f03472770636d",
+  "proxmox/proxmox-widget-toolkit": "b78504d0d5cd34f80df337620ec1cc7aa7f6f285"
 }
